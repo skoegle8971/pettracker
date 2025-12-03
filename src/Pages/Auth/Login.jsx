@@ -129,11 +129,11 @@ export default function Login() {
       navigator.webkitConnection;
     return connection
       ? {
-          effectiveType: connection.effectiveType,
-          downlink: connection.downlink,
-          rtt: connection.rtt,
-          saveData: connection.saveData,
-        }
+        effectiveType: connection.effectiveType,
+        downlink: connection.downlink,
+        rtt: connection.rtt,
+        saveData: connection.saveData,
+      }
       : "Network info not available";
   };
 
@@ -155,16 +155,15 @@ export default function Login() {
 
   const handleGithubLogin = () => {
     setLoading(true);
-    window.location.href = `https://github.com/login/oauth/authorize?client_id=${
-      import.meta.env.VITE_GITHUB_CLIENT_ID
-    }&redirect_uri=${import.meta.env.VITE_GITHUB_REDIRECT_URI}&scope=user`;
+    window.location.href = `https://github.com/login/oauth/authorize?client_id=${import.meta.env.VITE_GITHUB_CLIENT_ID
+      }&redirect_uri=${import.meta.env.VITE_GITHUB_REDIRECT_URI}&scope=user`;
   };
 
 
   const handleSkoegleLogin = () => {
     setLoading(true);
-      window.location.href = `https://skoegle.com/auth/signin?redirecting_auth_url=https://vmarg.skoegle.com/login`;
-  };  
+    window.location.href = `https://skoegle.com/auth/signin?redirecting_auth_url=https://vmarg.skoegle.com/login`;
+  };
 
 
 
@@ -223,7 +222,7 @@ export default function Login() {
           toast.error("An error occurred during GitHub login.");
         } finally {
           setTimeout(() => {
-          setLoading(false);
+            setLoading(false);
           }, 2000);
         }
       };
@@ -232,8 +231,8 @@ export default function Login() {
     }
   }, [code]);
 
-   useEffect(()=>{
- if (skoegleToken) {
+  useEffect(() => {
+    if (skoegleToken) {
       setLoading(true);
       const fetchGitHubToken = async () => {
         try {
@@ -292,7 +291,7 @@ export default function Login() {
 
       fetchGitHubToken();
     }
-   },[skoegleToken])
+  }, [skoegleToken])
 
 
 
@@ -404,16 +403,13 @@ export default function Login() {
           TimeZone: ${clientInfo.timeZone}
           Device: ${clientInfo.platform.os}
           Browser: ${clientInfo.browser.vendor}
-          Screen: ${clientInfo.screen.screenWidth}x${
-          clientInfo.screen.screenHeight
-        }
-          Battery: ${clientInfo.battery.level}% (${
-          clientInfo.battery.charging ? "Charging" : "Not Charging"
-        })
-          Network: ${
-            typeof clientInfo.network === "object"
-              ? clientInfo.network.effectiveType
-              : "N/A"
+          Screen: ${clientInfo.screen.screenWidth}x${clientInfo.screen.screenHeight
+          }
+          Battery: ${clientInfo.battery.level}% (${clientInfo.battery.charging ? "Charging" : "Not Charging"
+          })
+          Network: ${typeof clientInfo.network === "object"
+            ? clientInfo.network.effectiveType
+            : "N/A"
           }
           Language: ${clientInfo.browser.language}`.trim();
 
@@ -554,7 +550,7 @@ export default function Login() {
               // User doesn't exist or password is incorrect
               toast.error(
                 userCheckResult.message ||
-                  "User may not exist or the password is incorrect. Please check your credentials."
+                "User may not exist or the password is incorrect. Please check your credentials."
               );
             }
           } else if (step === "otp") {
@@ -697,7 +693,7 @@ export default function Login() {
   };
 
   return (
-    <Layout title="Vmarg - Login">
+    <Layout title="Pet Tracker - Login">
       <Container maxWidth="md" sx={{ py: { xs: 2, md: 8 } }}>
         <Fade in={clientInfoLoaded} timeout={600}>
           <Paper
@@ -731,7 +727,7 @@ export default function Login() {
                       Welcome Back
                     </Typography>
                     <Typography variant="body1" sx={{ opacity: 0.9, mb: 2 }}>
-                      Log in to access your V-Marg account and track your
+                      Log in to access your Pet Tracker account and track your
                       devices securely.
                     </Typography>
                     <Box sx={{ mt: 4 }}>
@@ -752,7 +748,7 @@ export default function Login() {
 
                   <Box sx={{ position: "absolute", bottom: 20, opacity: 0.7 }}>
                     <Typography variant="caption">
-                      © {new Date().getFullYear()} V-Marg by Skoegle
+                      © {new Date().getFullYear()} Pet-Tracker by Skoegle
                     </Typography>
                   </Box>
                 </Grid>
@@ -986,8 +982,8 @@ export default function Login() {
                           {resendLoading
                             ? "Resending..."
                             : isResendDisabled
-                            ? `Resend OTP (${cooldown}s)`
-                            : "Resend OTP"}
+                              ? `Resend OTP (${cooldown}s)`
+                              : "Resend OTP"}
                         </Button>
                       </Box>
                     </Fade>
@@ -1055,8 +1051,8 @@ export default function Login() {
                         {loading
                           ? "Please wait..."
                           : step === "login"
-                          ? "Continue"
-                          : "Continue"}
+                            ? "Continue"
+                            : "Continue"}
                       </Button>
                     </Box>
 
@@ -1068,7 +1064,7 @@ export default function Login() {
                           sx={{ my: 3, display: "flex", alignItems: "center" }}
                         >
                           <Divider sx={{ flexGrow: 1 }} />
-                          <Typography
+                          {/* <Typography
                             sx={{
                               mx: 2,
                               color: "text.secondary",
@@ -1076,12 +1072,12 @@ export default function Login() {
                             }}
                           >
                             OR
-                          </Typography>
+                          </Typography> */}
                           <Divider sx={{ flexGrow: 1 }} />
                         </Box>
 
                         {/* Google Button */}
-                        <Button
+                        {/* <Button
                           onClick={() => googleLogin()}
                           variant="outlined"
                           startIcon={
@@ -1109,8 +1105,8 @@ export default function Login() {
                           }}
                         >
                           Continue with Google
-                        </Button>
-  <Button
+                        </Button> */}
+                        {/* <Button
                           variant="contained"
                           fullWidth
                           startIcon={
@@ -1137,7 +1133,7 @@ export default function Login() {
                           }}
                         >
                           Continue with Skoegle
-                        </Button>
+                        </Button> */}
                         {/* GitHub Button */}
                         {/* <Button
                           variant="contained"

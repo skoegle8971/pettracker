@@ -155,7 +155,7 @@ export default function RegisterDevice() {
   };
 
   return (
-    <Layout title={"Vmarg - Register Device"}>
+    <Layout title={"Pet Tracker - Register Device"}>
       <Container maxWidth="md" sx={{ mt: 3, mb: 4 }}>
         <Paper 
           elevation={3} 

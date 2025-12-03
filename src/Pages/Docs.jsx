@@ -68,7 +68,7 @@ const sectionsData = [
     content: (
       <>
         <Typography gutterBottom>
-          The VMARG Tracker Logs API allows you to send and retrieve GPS tracking logs for devices.
+          The Pet Tracker Logs API allows you to send and retrieve GPS tracking logs for devices.
         </Typography>
         <ul>
           <li>Domain: <strong>dev-vmarg.skoegle.co.in</strong> (HTTP & HTTPS)</li>
@@ -189,7 +189,7 @@ const sectionsData = [
     title: "Support",
     content: (
       <>
-        <Typography gutterBottom>Contact the VMARG technical team:</Typography>
+        <Typography gutterBottom>Contact the Pet Tracker technical team:</Typography>
         <ul>
           <li>Email: <a href="mailto:contact@skoegle.com">contact@skoegle.com</a></li>
           <li>Phone: 9591367327</li>
@@ -211,7 +211,7 @@ export default function Docs() {
       <CssBaseline />
       <Container maxWidth="xl" sx={{ py: 4 }}>
         <Typography variant="h3" gutterBottom>
-          VMARG API Documentation
+          Pet Tracker API Documentation
         </Typography>
         <Grid container spacing={4}>
           {/* Left: Navigation sidebar */}

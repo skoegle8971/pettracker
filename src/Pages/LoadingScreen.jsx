@@ -146,7 +146,7 @@ const LoadingScreen = () => {
       { value: 65, text: 'Syncing...' },
       { value: 80, text: 'Preparing tracking interface...' },
       { value: 95, text: 'Almost ready...' },
-      { value: 100, text: 'Welcome to Vmarg!' }
+      { value: 100, text: 'Welcome to Pet Tracker!' }
     ];
 
     let currentStep = 0;
@@ -270,7 +270,7 @@ const LoadingScreen = () => {
                 letterSpacing: 1,
               }}
             >
-              V-MARG
+              PET-TRACKER
             </Typography>
             
             <Typography 
@@ -400,7 +400,7 @@ const LoadingScreen = () => {
                   }}
                 >
                   {progress < 50 ? 
-                    "Tip: V-Marg provides real-time location tracking for your entire fleet" : 
+                    "Tip: Pet Tracker provides real-time location tracking for your entire fleet" : 
                     progress < 80 ? 
                     "Tip: You can set up custom alerts for specific geographic zones" :
                     "Tip: Access your tracking data securely from any device"}

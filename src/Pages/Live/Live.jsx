@@ -487,7 +487,7 @@ export default function Live() {
 
   if (loading) {
     return (
-      <Layout title={"Vmarg - Live"}>
+      <Layout title={"Pet Tracker - Live"}>
         <Container maxWidth="xl" sx={{ py: 4 }}>
           <Box sx={{
             display: 'flex',
@@ -567,7 +567,7 @@ export default function Live() {
     );
   }
   return (
-    <Layout title={"Vmarg - Live Tracking"}>
+    <Layout title={"Pet Tracker - Live Tracking"}>
       <Container maxWidth="xl" sx={{ py: { xs: 2, md: 4 } }}>
         <Fade in={!loading}>
           <Box sx={{
