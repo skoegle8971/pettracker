@@ -209,6 +209,46 @@ const DeviceStatusCard = ({
                 </Grid>
               </Grid>
             </Grid>
+
+            <Grid item xs={12}>
+              <Typography variant="subtitle2" mb={1} color="text.secondary">
+                Pet Status
+              </Typography>
+              <Grid container spacing={1}>
+                <Grid item xs={6}>
+                  <Box display="flex" alignItems="center">
+                    {/* <MainIcon fontSize="small" sx={{ mr: 1, color: 'primary.main' }} /> */}
+                    <Typography variant="body2">Step Count:</Typography>
+                    <Typography variant="body2" fontWeight="medium" ml={0.5}>
+                      {Math.random() * 10000 | 0}
+                    </Typography>
+                  </Box>
+                </Grid>
+                <Grid item xs={6}>
+                  <Box>
+                    <Box display="flex" alignItems="center" mb={0.5}>
+                      {/* <BatteryIcon fontSize="small" sx={{ mr: 1, color: batteryColor }} /> */}
+                      <Typography variant="body2">Distance:</Typography>
+                      <Typography variant="body2" fontWeight="medium" ml={0.5}>
+                        {Math.random() * 5 | 0} km
+                      </Typography>
+                    </Box>
+                  </Box>
+                </Grid>
+
+                  <Grid item xs={6}>
+                  <Box>
+                    <Box display="flex" alignItems="center" mb={0.5}>
+                      {/* <BatteryIcon fontSize="small" sx={{ mr: 1, color: batteryColor }} /> */}
+                      <Typography variant="body2">Activity:</Typography>
+                      <Typography variant="body2" fontWeight="medium" ml={0.5}>
+                        {["sleep", "walking", "running"][Math.floor(Math.random() * 3)]}
+                      </Typography>
+                    </Box>
+                  </Box>
+                </Grid>
+              </Grid>
+            </Grid>
             {/* ✅ End of Added Section */}
           </Grid>
         )}
